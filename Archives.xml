@@ -1,1 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><ROOT></ROOT> 
+<?xml version="1.0" encoding="UTF-8"?><ROOT>
+<ArchInfo Date="1797343739480" Description="" Name="List Job" PackageName="List Job.spk" UserID="BRUNO@SASBAP" Version="cd0ae43">
+<ContainObj>SBIP://METASERVER/Orion Star/diftdevops(Folder)</ContainObj>
+<ContainObj>SBIP://METASERVER/Orion Star/diftdevops/List_job(Job)</ContainObj>
+<ContainObj>SBIP://METASERVER/Orion Star/diftdevops/List_job.sas(Note)</ContainObj>
+</ArchInfo>
+</ROOT>
+
