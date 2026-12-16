@@ -9,4 +9,19 @@
 <ContainObj>SBIP://METASERVER/Orion Star/diftdevops/List_job(Job)</ContainObj>
 <ContainObj>SBIP://METASERVER/Orion Star/diftdevops/List_job.sas(Note)</ContainObj>
 </ArchInfo>
+<ArchInfo Date="1797430542372" Description="" Name="qmm_practice" PackageName="qmm_practice.spk" UserID="BRUNO@SASBAP" Version="19d3129">
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice(Folder)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Jobs(Folder)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Mart(Folder)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Src(Folder)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Jobs/J_Load_Transactions(Job)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Jobs/J_Load_Transactions.sas(Note)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Mart/FACT_TRX(Table)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Mart/RECON_CONTROL(Table)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Mart/REJECT_TRX(Table)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Src/TRANSACTIONS(Table)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Mart/MART(Library)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/Src/SRC(Library)</ContainObj>
+<ContainObj>SBIP://METASERVER/Shared Data/qmm_practice/CTL(Library)</ContainObj>
+</ArchInfo>
 </ROOT>
